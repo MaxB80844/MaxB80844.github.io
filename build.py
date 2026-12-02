@@ -1,6 +1,6 @@
 import os, sys
 OUT = sys.argv[1]
-NAME = "Max Aberinger"
+NAME = "Max Beringer"
 EMAIL = "you@email.com"
 LINKEDIN = "https://www.linkedin.com/in/your-handle"
 
@@ -43,7 +43,7 @@ def header(active):
         for f, n in PAGES[1:])
     mlinks = "".join(f'<a href="{f}">{n}<span class="mono muted">0{i+1}</span></a>' for i, (f, n) in enumerate(PAGES))
     return f"""<header class="site-header">
-  <a href="index.html" class="logo" aria-label="Home"><span class="sq"></span>MA/</a>
+  <a href="index.html" class="logo" aria-label="Home"><span class="sq"></span>MB/</a>
   <nav class="nav" aria-label="Main">{links}</nav>
   <button class="menu-btn mono" aria-label="Open menu">Menu</button>
 </header>
